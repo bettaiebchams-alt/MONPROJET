@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="auteur" content="Bettaieb Chams">
+    <meta name="description" content="Formulaire de contact">
+    <title>Contact - Questions sur la Coagulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Contactez-nous</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="physiologie.html">Physiologie</a></li>
+            <li><a href="maladies.html">Maladies</a></li>
+            <li><a href="diagnostic.html">Diagnostic</a></li>
+            <li><a href="traitement.html">Traitement</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="conteneur-principal">
+        <main>
+            <section>
+                <h2>Formulaire de Contact</h2>
+                
+                <form action="#" method="post">
+                    <table class="form-table">
+                        <tr>
+                            <td width="30%"><label for="nom">Nom :</label></td>
+                            <td><input type="text" id="nom" name="nom" required></td>
+                        </tr>
+                        <tr>
+                            <td><label for="prenom">Prénom :</label></td>
+                            <td><input type="text" id="prenom" name="prenom" required></td>
+                        </tr>
+                        <tr>
+                            <td><label for="email">Email :</label></td>
+                            <td><input type="email" id="email" name="email" required></td>
+                        </tr>
+                        <tr>
+                            <td><label for="sujet">Sujet :</label></td>
+                            <td>
+                                <select id="sujet" name="sujet" required>
+                                    <option value="">Choisir un sujet</option>
+                                    <option value="physiologie">Physiologie</option>
+                                    <option value="maladies">Maladies</option>
+                                    <option value="diagnostic">Diagnostic</option>
+                                    <option value="traitement">Traitement</option>
+                                    <option value="autre">Autre</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="message">Message :</label></td>
+                            <td><textarea id="message" name="message" rows="5" required></textarea></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" class="buttons-cell">
+                                <input type="submit" value="Envoyer">
+                                <input type="reset" value="Effacer">
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </section>
+
+            <section class="coordonnees">
+                <h2>Mes Coordonnées</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p><a href="mailto:bettaiebchams@gmail.com">bettaiebchams@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-details">
+                            <h3>Téléphone</h3>
+                            <p><a href="tel:+21629275621">+216 29 275 621</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div class="contact-details">
+                            <h3>Disponibilité</h3>
+                            <p>Lundi - Vendredi: 9h00 - 17h00</p>
+                            <p>Week-end: Sur rendez-vous</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="informations-supplementaires">
+                <h3>Informations supplémentaires :</h3>
+                <p>Pour des questions médicales urgentes, veuillez consulter votre médecin traitant ou vous rendre à l'hôpital le plus proche.</p>
+                <p>Je m'efforce de répondre à tous les messages dans un délai de 24 à 48 heures.</p>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2025 - Bettaieb Chams - Site sur la Physiologie de la Coagulation</p>
+            <p>Email: bettaiebchams@gmail.com | Tél: +216 29 275 621</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,558 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #f8f0f0 0%, #e8d6d6 100%);
+    min-height: 100vh;
+}
+
+/* Header avec animation */
+header {
+    background: linear-gradient(135deg, #800020 0%, #600018 100%);
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+    animation: fadeInDown 1s ease-out;
+    box-shadow: 0 4px 15px rgba(128, 0, 32, 0.3);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    color: white; /* TITRE EN BLANC */
+}
+
+.description {
+    color: white; /* SOUS-TITRE EN BLANC */
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Navigation avec hover animé -  */
+nav {
+    background: linear-gradient(135deg, #900028 0%, #700020 100%);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    animation: slideIn 1s ease-out;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin: 0 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    position: relative;
+    overflow: hidden;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
+}
+
+nav a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+nav a:hover::before {
+    left: 100%;
+}
+
+/* Conteneur principal */
+.conteneur-principal {
+    display: flex;
+    max-width: 1200px;
+    margin: 2rem auto;
+    gap: 2rem;
+    padding: 0 1rem;
+    animation: fadeInUp 1s ease-out;
+}
+
+/* Sections principales */
+main {
+    flex: 2;
+}
+
+section {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(128, 0, 32, 0.1);
+    margin-bottom: 2rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(128, 0, 32, 0.15);
+}
+
+/* Images centrées avec animation */
+.article-image {
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 1rem auto;
+    display: block;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.article-image:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Tableaux stylisés  */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-out;
+}
+
+th, td {
+    border: 1px solid #d4a0a0;
+    padding: 15px;
+    text-align: left;
+}
+
+th {
+    background: linear-gradient(135deg, #800020 0%, #600018 100%);
+    color: white;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background-color: #f8f0f0;
+}
+
+tr:hover {
+    background-color: #f0e0e0;
+    transition: background-color 0.3s ease;
+}
+
+/* Médias centrés */
+audio, video {
+    max-width: 100%;
+    margin: 20px auto;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Aside */
+aside {
+    flex: 1;
+}
+
+.apropos {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(128, 0, 32, 0.1);
+    animation: fadeInRight 1s ease-out;
+}
+
+/* Footer  */
+footer {
+    background: linear-gradient(135deg, #800020 0%, #600018 100%);
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 2rem;
+    animation: fadeInUp 1s ease-out;
+}
+
+/* Formulaires */
+form {
+    margin: 20px 0;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 2px solid #d4a0a0;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #800020;
+    box-shadow: 0 0 0 3px rgba(128, 0, 32, 0.2);
+}
+
+input[type="submit"], input[type="reset"] {
+    width: auto;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #800020 0%, #600018 100%);
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+input[type="submit"]:hover, input[type="reset"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(128, 0, 32, 0.4);
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Boutons avec effet de pulse - MODIFIE EN BORDEAUX */
+.btn-pulse {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #800020 0%, #600018 100%);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    animation: pulse 2s infinite;
+}
+
+.btn-pulse:hover {
+    animation: none;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(128, 0, 32, 0.4);
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(128, 0, 32, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(128, 0, 32, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(128, 0, 32, 0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .conteneur-principal {
+        flex-direction: column;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    nav li {
+        margin: 5px 0;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    section {
+        padding: 1.5rem;
+    }
+    
+    .article-image {
+        height: 200px;
+    }
+}
+
+/* Effets de texte - MODIFIE POUR LES TITRES EN BLANC */
+h1, h2, h3 {
+    color: #800020; /* Couleur bordeaux pour les titres dans le contenu */
+    margin-bottom: 1rem;
+}
+
+/* Exception pour les titres dans le header qui doivent être en blanc */
+header h1,
+header h2,
+header h3 {
+    color: white;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+h3 {
+    font-size: 1.4rem;
+}
+
+/* Cartes d'article avec animation */
+.article-blog {
+    background: white;
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 5px 20px rgba(128, 0, 32, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.article-blog:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(128, 0, 32, 0.15);
+}
+
+.article-meta {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #d4a0a0;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.date {
+    margin-right: 1rem;
+}
+
+.categorie {
+    background: linear-gradient(135deg, #800020 0%, #600018 100%);
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    display: inline-block;
+}
+
+/* Styles spécifiques pour les pages de contenu */
+.articles-recents h2,
+.apropos h2 {
+    color: #800020;
+    border-bottom: 2px solid #800020;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+/* Styles pour la page contact */
+.coordonnees {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(128, 0, 32, 0.1);
+    margin-bottom: 2rem;
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+    background: #f8f0f0;
+    border-radius: 10px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.contact-item:hover {
+    transform: translateX(10px);
+    background: #f0e0e0;
+}
+
+.contact-icon {
+    font-size: 2rem;
+    background: linear-gradient(135deg, #800020 0%, #600018 100%);
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.contact-details h3 {
+    color: #800020;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.contact-details p {
+    margin: 0.25rem 0;
+    color: #555;
+}
+
+.contact-details a {
+    color: #800020;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-details a:hover {
+    color: #600018;
+    text-decoration: underline;
+}
+
+.informations-supplementaires {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(128, 0, 32, 0.1);
+    margin-bottom: 2rem;
+    animation: fadeInUp 1s ease-out;
+}
+
+.informations-supplementaires h3 {
+    color: #800020;
+    margin-bottom: 1rem;
+}
+
+.informations-supplementaires p {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+/* Style pour le tableau du formulaire de contact */
+.form-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    animation: fadeIn 1s ease-out;
+}
+
+.form-table td {
+    padding: 15px;
+    border-bottom: 1px solid #d4a0a0;
+    vertical-align: top;
+}
+
+.form-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Adaptation du footer pour la page contact */
+.footer-content p {
+    margin: 0.25rem 0;
+}
+
+/* Responsive pour la page contact */
+@media (max-width: 768px) {
+    .contact-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+    
+    .contact-icon {
+        align-self: center;
+    }
+    
+    .form-table td {
+        display: block;
+        width: 100%;
+        padding: 10px;
+    }
+    
+    .form-table td[width="30%"] {
+        width: 100%;
+        font-weight: bold;
+        background: #f8f0f0;
+        border-bottom: none;
+    }
+}
